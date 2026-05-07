@@ -1,0 +1,24 @@
+{
+  "name": "auditledge/auditledge-php",
+  "description": "Official PHP SDK for Auditledge — Audit Log API for SaaS developers",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Auditledge",
+      "email": "hello@auditledge.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Auditledge\\": "src/"
+    }
+  },
+  "homepage": "https://auditledge.com",
+  "keywords": ["audit", "audit-log", "audit-trail", "saas", "compliance"]
+}
